@@ -8,7 +8,7 @@
     },
 
     "require": {
-        "metarisc-odt/lexical-parser": "*",
+        "metarisc-odt/lexical-parser": "dev-fix/odt-rendering-improvements",
         "beberlei/assert": "^3.3",
         "metarisc-odt/base-odt-template": "dev-main"
     },

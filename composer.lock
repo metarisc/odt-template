@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f6d9a77deb092c589678acf2313bcc68",
+    "content-hash": "3ea3eb8308681e700949c16d2ff73059",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -745,32 +745,31 @@
         },
         {
             "name": "metarisc-odt/lexical-parser",
-            "version": "dev-main",
+            "version": "dev-fix/odt-rendering-improvements",
             "source": {
                 "type": "git",
                 "url": "https://github.com/metarisc/lexical-parser-php.git",
-                "reference": "2ba7db79fa888e48869d48cf78461a898aaa0e4b"
+                "reference": "e4191457d6fdd64421927853563d483412e9b314"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/metarisc/lexical-parser-php/zipball/2ba7db79fa888e48869d48cf78461a898aaa0e4b",
-                "reference": "2ba7db79fa888e48869d48cf78461a898aaa0e4b",
+                "url": "https://api.github.com/repos/metarisc/lexical-parser-php/zipball/e4191457d6fdd64421927853563d483412e9b314",
+                "reference": "e4191457d6fdd64421927853563d483412e9b314",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
                 "ext-dom": "*",
                 "ext-libxml": "*",
                 "ext-mbstring": "*",
-                "nelexa/zip": "^4.0"
+                "nelexa/zip": "^4.0",
+                "php": "^8.2"
             },
             "require-dev": {
                 "kdubuc/php-cs-fixer-rules": "^1.0",
+                "phpunit/phpunit": "^10.5",
                 "symfony/var-dumper": "^7.1",
-                "vimeo/psalm": "^5.26",
-                "phpunit/phpunit": "^10.5"
+                "vimeo/psalm": "^5.26"
             },
-            "default-branch": true,
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -779,11 +778,17 @@
             },
             "notification-url": "https://packagist.org/downloads/",
             "description": "Convertit le JSON de l'éditeur Lexical en documents OpenDocument Text (ODT).",
+            "keywords": [
+                "OpenDocument",
+                "converter",
+                "lexical",
+                "odt"
+            ],
             "support": {
                 "issues": "https://github.com/metarisc/lexical-parser-php/issues",
-                "source": "https://github.com/metarisc/lexical-parser-php/tree/main"
+                "source": "https://github.com/metarisc/lexical-parser-php/tree/fix/odt-rendering-improvements"
             },
-            "time": "2026-11-30T07:32:05+00:00"
+            "time": "2026-11-19T14:06:09+00:00"
         },
         {
             "name": "nelexa/zip",
@@ -4953,6 +4958,7 @@
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
+        "metarisc-odt/lexical-parser": 20,
         "metarisc-odt/base-odt-template": 20
     },
     "prefer-stable": true,
